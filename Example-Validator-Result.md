@@ -5,7 +5,7 @@ The basic structure of a validator result object is:
 ```js
 var data = {
     raw: {
-        "input": "" // i.e. object, json, url, or signature
+        "input": "" // i.e. object, json string, url, or signature
     },
     parse: {
         "version": "1.1.0",
