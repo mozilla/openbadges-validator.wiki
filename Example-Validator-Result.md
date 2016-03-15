@@ -26,7 +26,7 @@ var data = {
     },
     resources: {}, // Information about fetched resources, i.e. images, filetype headers, extension contexts
     unrevoked: true, // Whether the badge has been revoked, only required for signed verification
-    signature: // Whether the signature matches, only required for signed verification
+    signature: true, // Whether the signature matches, only required for signed verification
     deep_equal: true, // Whether the remote matches the passed badge object, only required for hosted verification
     extension_schemas: {
         "myExtension": {} // The fetched schema document (json object)
