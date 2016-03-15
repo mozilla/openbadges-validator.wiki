@@ -13,8 +13,7 @@ var data = {
         "scheme": "1.1.0-hosted",
         "assertion": {} // The extracted/fetched assertion object
     },
-    assertion: {} // Same as parse.assertion
-    },
+    assertion: {}, // Same as parse.assertion
     guid: "ab4a19c9968e56c99d8dbbb473d867a9d996e583500c2754a513269a49130931",
     badge: {}, // The extracted/fetched badgeClass object
     issuer: {}, // The extracted/fetched issuerOrganization object
