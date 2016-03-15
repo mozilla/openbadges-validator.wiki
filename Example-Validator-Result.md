@@ -37,6 +37,54 @@ var data = {
 
 ## Full result object
 
+#### Example input
+
+```js
+var assertion = {
+    "@context": "https://w3id.org/openbadges/v1",
+    "type": "Assertion",
+    "id": "https://example.org/assertion/1",
+    "uid": "d3c4ff",
+    "recipient": {
+        "identity": "sha256$8f0e05590e2335853044e4ec212978013a9a416a4a711a0813ce1f97574e4d54",
+        "salt": "seasalt",
+        "hashed": true,
+        "type": "email"
+    },
+    "verify": {
+        "type": "hosted",
+        "url": "https://example.org/1.1/assertion"
+    },
+    "badge": "https://example.org/1.1/badge",
+    "issuedOn": "2013-02-18T18:10+0500",
+    "image": "https://example.org/assertion-image",
+    "evidence": "https://example.org/evidence",
+    "expires": "2014-02-18T18:10+0500",
+    "myExtension": {
+        "@context": "https://example.org/1.1/MyExtension/context.json",
+        "type": [
+            "Extension",
+            "extensions:MyExtension"
+        ],
+        "myBoolean": true,
+        "myInteger": 2,
+        "myString": "foo",
+        "myObject": {
+            "myProperty": "myValue"
+        },
+        "myOptionalString": "bar"
+    }
+};
+validator(assertion, function (err, data) {
+    if (err == null)
+        console.log(data);
+}, '1.1.0');
+```
+
+#### Example result
+
+Produces:
+
 ```json
 {
     "raw": {
