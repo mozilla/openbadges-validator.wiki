@@ -29,7 +29,7 @@ var data = {
     extension_schemas: {
         "myExtension": {} // The fetched schema document (json object)
     },
-    "validate_extensions": {
+    validate_extensions: {
         "myExtension": {} // A jsonschema ValidatorResult object
     }
 };
