@@ -15,7 +15,7 @@ var data = {
     assertion: {} // Same as parse.assertion
     },
     guid: "ab4a19c9968e56c99d8dbbb473d867a9d996e583500c2754a513269a49130931",
-    badg": {}, // The extracted/fetched badgeClass object
+    badge: {}, // The extracted/fetched badgeClass object
     issuer: {}, // The extracted/fetched issuerOrganization object
     objects: true, // Whether the objects pass validation
     recipient: true, // Whether the recipients' interdependent fields match properly
