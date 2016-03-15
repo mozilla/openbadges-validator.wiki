@@ -1,5 +1,7 @@
 ## Overview
 
+The basic structure of a validator result object is:
+
 ```js
 var data = {
     raw: {
