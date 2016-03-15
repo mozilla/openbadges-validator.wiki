@@ -22,7 +22,7 @@ var data = {
     extensions: {
         "myExtension": {} // The extracted extension objects from the 1.1 badge object.
     },
-    resources: {}, // Information about fetched resources, i.e. images, filetype headers
+    resources: {}, // Information about fetched resources, i.e. images, filetype headers, extension contexts
     unrevoked: true, // Whether the badge has been revoked, only required for signed verification
     signature: // Whether the signature matches, only required for signed verification
     deep_equal: true, // Whether the remote matches the passed badge object, only required for hosted verification
