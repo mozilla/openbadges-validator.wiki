@@ -1,3 +1,41 @@
+## Overview
+
+{
+    raw: {
+        "input": "" // i.e. object, url, or signature
+    },
+    parse: {
+        "version": "1.1.0",
+        "type": "hosted",
+        "scheme": "1.1.0-hosted",
+        "assertion": {} // The extracted/fetched assertion object
+        }
+    },
+    assertion: {} // Same as parse.assertion
+    },
+    guid: "ab4a19c9968e56c99d8dbbb473d867a9d996e583500c2754a513269a49130931",
+    badg": {}, // The extracted/fetched badgeClass object
+    issuer: {}, // The extracted/fetched issuerOrganization object
+    objects: true, // Whether the objects pass validation
+    recipient: true, // Whether the recipients' interdependent fields match properly
+    extensions: {
+        "myExtension": {} // The extracted extension objects from the 1.1 badge object.
+    },
+    resources: {}, // Information about fetched resources, i.e. images, filetype headers
+    unrevoked: true, // Whether the badge has been revoked, only required for signed verification
+    signature: // Whether the signature matches, only required for signed verification
+    deep_equal: true, // Whether the remote matches the passed badge object, only required for hosted verification
+    extension_schemas: {
+        "myExtension": {} // The fetched schema document (json object)
+    },
+    "validate_extensions": {
+        "myExtension": {} // A jsonschema ValidatorResult object
+    }
+}
+
+
+## Full result object
+
 ```json
 {
     "raw": {
