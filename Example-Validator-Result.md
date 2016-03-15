@@ -78,8 +78,16 @@ var assertion = {
     }
 };
 validator(assertion, function (err, data) {
-    if (err == null)
+    if (err == null) {
+        // Success! This is a valid badge. Let's check out all the data:
         console.log(data);
+    }
+    else {
+       // Oops! Something is wrong. Let's see the error message:
+       console.log(err);
+       // ...and let's also see the data we collected before we bailed:
+       console.log(data);
+    }
 }, '1.1.0');
 ```
 
