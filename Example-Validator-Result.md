@@ -1,5 +1,6 @@
 ## Overview
 
+```json
 {
     raw: {
         "input": "" // i.e. object, url, or signature
@@ -32,7 +33,7 @@
         "myExtension": {} // A jsonschema ValidatorResult object
     }
 }
-
+```
 
 ## Full result object
 
