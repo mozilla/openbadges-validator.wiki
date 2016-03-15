@@ -1,7 +1,7 @@
 ## Overview
 
-```json
-{
+```js
+var data = {
     raw: {
         "input": "" // i.e. object, url, or signature
     },
@@ -32,7 +32,7 @@
     "validate_extensions": {
         "myExtension": {} // A jsonschema ValidatorResult object
     }
-}
+};
 ```
 
 ## Full result object
