@@ -5,14 +5,13 @@ The basic structure of a validator result object is:
 ```js
 var data = {
     raw: {
-        "input": "" // i.e. object, url, or signature
+        "input": "" // i.e. object, json, url, or signature
     },
     parse: {
         "version": "1.1.0",
         "type": "hosted",
         "scheme": "1.1.0-hosted",
         "assertion": {} // The extracted/fetched assertion object
-        }
     },
     assertion: {} // Same as parse.assertion
     },
